@@ -1,9 +1,9 @@
-> [!note]
+> [!TIP]
 > AbuseIPDB
 [Подключения модуля AbuseIPDB](https://www.abuseipdb.com/categories)
 
 
-> [!tip]
+> [!NOTE]
 > Источники для вдохновения:
 >
 > * [Fail2ban HOWTOs](https://www.fail2ban.org/wiki/index.php/HOWTOs)
