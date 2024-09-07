@@ -1,1 +1,1 @@
-Welcome to the sysadmin wiki!
+Краткие и не очень заметки
