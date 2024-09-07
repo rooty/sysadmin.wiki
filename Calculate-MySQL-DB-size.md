@@ -1,3 +1,4 @@
+Запрос для подсчета размера баз в MySQL
 ```sql
 SELECT table_schema AS "Database", 
 ROUND(SUM(data_length + index_length) / 1024 / 1024, 2) AS "Size (MB)" 
