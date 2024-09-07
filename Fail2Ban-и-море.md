@@ -1,6 +1,6 @@
 > [!note]
 > AbuseIPDB
-[Подключения модуля AbuseIPDB Категории AbuseIPDB](https://www.abuseipdb.com/categories)
+[Подключения модуля AbuseIPDB](https://www.abuseipdb.com/categories)
 
 
 > [!tip]
